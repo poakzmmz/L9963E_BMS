@@ -1,0 +1,24 @@
+# STM32CubeIDE / Eclipse
+.settings/
+*.launch
+*.log
+
+# Build output
+Debug/
+Release/
+build/
+cmake-build-*/
+*.o
+*.d
+*.su
+*.map
+*.elf
+*.bin
+*.hex
+*.list
+
+# OS / editor
+Thumbs.db
+.DS_Store
+*.tmp
+
